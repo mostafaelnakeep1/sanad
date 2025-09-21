@@ -1,26 +1,34 @@
 {
   "expo": {
-    "name": "luxcar-app",
-    "slug": "luxcar-app",
+    "name": "سنــد",
+    "slug": "sanad-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "locales": {
+      "ar": "./locales/ar.json"
+    },
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "CFBundleLocalizations": ["ar"],
+        "CFBundleDevelopmentRegion": "ar"
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "locale": "ar"
     },
     "web": {
       "favicon": "./assets/favicon.png"

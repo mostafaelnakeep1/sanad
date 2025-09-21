@@ -1,0 +1,103 @@
+{
+  "app": {
+    "name": "سنــد",
+    "description": "تطبيق سنــد للخير والعطاء"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "categories": "الفئات",
+    "urgent": "عاجل",
+    "nearCompletion": "قارب التمام",
+    "nearby": "بالقرب منك",
+    "profile": "الملف الشخصي",
+    "notifications": "الإشعارات",
+    "offers": "العروض",
+    "favorites": "المفضلة"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "close": "إغلاق",
+    "done": "تم",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب"
+  },
+  "donation": {
+    "title": "التبرع",
+    "amount": "المبلغ",
+    "collected": "المُجمّع",
+    "remaining": "المتبقي",
+    "progress": "التقدم",
+    "complete": "مكتمل",
+    "urgent": "عاجل",
+    "nearCompletion": "قارب التمام",
+    "categories": "الفئات",
+    "paymentMethods": "وسائل الدفع",
+    "bankAccount": "حساب بنكي",
+    "vodafoneCash": "فودافون كاش",
+    "instaPay": "إنستاباي"
+  },
+  "case": {
+    "title": "الحالة",
+    "name": "اسم الحالة",
+    "description": "وصف الحالة",
+    "phone": "رقم الموبايل",
+    "address": "العنوان",
+    "city": "المدينة",
+    "organization": "الجمعية أو المشرف",
+    "publishedAt": "تاريخ النشر",
+    "attachments": "المرفقات",
+    "viewDetails": "عرض التفاصيل",
+    "donate": "تبرع الآن",
+    "share": "مشاركة",
+    "report": "إبلاغ"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "totalDonations": "إجمالي التبرعات",
+    "personalData": "البيانات الشخصية",
+    "donationHistory": "سجل التبرعات",
+    "contactUs": "تواصل معنا",
+    "settings": "الإعدادات",
+    "inviteFriend": "دعوة صديق",
+    "logout": "تسجيل الخروج"
+  },
+  "messages": {
+    "donationSuccess": "تم التبرع بنجاح",
+    "donationFailed": "فشل في التبرع",
+    "networkError": "خطأ في الشبكة",
+    "invalidAmount": "مبلغ غير صحيح",
+    "requiredField": "هذا الحقل مطلوب",
+    "invalidEmail": "بريد إلكتروني غير صحيح",
+    "invalidPhone": "رقم هاتف غير صحيح"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
